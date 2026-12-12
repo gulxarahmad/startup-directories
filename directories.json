@@ -1,0 +1,19 @@
+{
+  "organization": "Stackfern Labs",
+  "website": "https://stackfernlabs.com",
+  "updated_at": "2026-12-13",
+  "directories": [
+    {
+      "name": "Launchory",
+      "url": "https://www.launchory.app",
+      "contact_email": "support@launchory.app",
+      "focus": "Curated startup directory for SaaS, AI tools & software products"
+    },
+    {
+      "name": "BetaStash",
+      "url": "https://www.betastash.com",
+      "contact_email": "betastash@stackfernlabs.com",
+      "focus": "Early-access & beta launches directory with live Beta Drops"
+    }
+  ]
+}
