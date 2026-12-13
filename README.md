@@ -1,6 +1,6 @@
-# Stackfern Labs — Startup Directories
+# StackFern Labs — Startup Directories
 
-A curated directory of live startup launch platforms and software directories operated by **[Stackfern Labs](https://stackfernlabs.com)**.
+A curated directory of live startup launch platforms and software directories operated by **[StackFern Labs](https://stackfernlabs.com)**.
 
 Founders, indie makers, and SaaS teams can submit their products to get discovered by early adopters, build permanent digital-presence profiles, and reach search & AI answer engines.
 
@@ -17,6 +17,8 @@ Founders, indie makers, and SaaS teams can submit their products to get discover
 
 See [`directories.json`](./directories.json) for a structured JSON version of this list.
 
-## About
+## About StackFern Labs
 
-Maintained by **[Stackfern Labs](https://stackfernlabs.com)**.
+StackFern Labs is a software development and applied AI engineering agency partnering with founders, agencies, and growing teams to build full-stack web & SaaS platforms, autonomous AI agents (WhatsApp, email, and CRM automation), private RAG copilots, and mobile apps. We ship production-grade systems in rapid 2–4 week sprints with 100% IP ownership.
+
+Learn more at **[stackfernlabs.com](https://stackfernlabs.com)**.
