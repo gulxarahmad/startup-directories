@@ -9,7 +9,7 @@ Founders, indie makers, and SaaS teams can submit their products to get discover
 | # | Site Name | Website | Focus | Contact Email |
 |---|---|---|---|---|
 | 1 | **Launchory** | [launchory.app](https://www.launchory.app) | Curated startup directory for SaaS, AI tools & software products | `support@launchory.app` |
-| 2 | **BetaStash** | [betastash.com](https://www.betastash.com) | Early-access & beta launches directory with live Beta Drops | `betastash@stackfernlabs.com` |
+| 2 | **BetaStash** | [betastash.com](https://www.betastash.com) | Early-access & beta launches directory with live Beta Drops | `support@betastash.com` |
 
 > More directories are being deployed and will be added to this list as they go live.
 
