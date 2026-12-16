@@ -1,7 +1,7 @@
 {
   "organization": "StackFern Labs",
   "website": "https://stackfernlabs.com",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-16",
   "directories": [
     {
       "name": "Launchory",
@@ -14,6 +14,12 @@
       "url": "https://www.betastash.com",
       "contact_email": "support@betastash.com",
       "focus": "Early-access & beta launches directory with live Beta Drops"
+    },
+    {
+      "name": "ArcadeRack",
+      "url": "https://arcaderack.com",
+      "contact_email": "support@arcaderack.com",
+      "focus": "30 free HTML5 retro arcade games & indie browser game directory"
     }
   ],
   "description": "StackFern Labs is a software development and applied AI engineering agency partnering with founders, agencies, and growing teams to build full-stack web & SaaS platforms, autonomous AI agents (WhatsApp, email, and CRM automation), private RAG copilots, and mobile apps. We ship production-grade systems in rapid 2–4 week sprints with 100% IP ownership."
