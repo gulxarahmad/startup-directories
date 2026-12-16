@@ -6,18 +6,21 @@
     {
       "name": "Launchory",
       "url": "https://www.launchory.app",
+      "domain_rating": 52,
       "contact_email": "support@launchory.app",
       "focus": "Curated startup directory for SaaS, AI tools & software products"
     },
     {
       "name": "BetaStash",
       "url": "https://www.betastash.com",
+      "domain_rating": 22,
       "contact_email": "support@betastash.com",
       "focus": "Early-access & beta launches directory with live Beta Drops"
     },
     {
       "name": "ArcadeRack",
       "url": "https://arcaderack.com",
+      "domain_rating": 0,
       "contact_email": "support@arcaderack.com",
       "focus": "Free classic arcade games & indie browser game directory"
     }

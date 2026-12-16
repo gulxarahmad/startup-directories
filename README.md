@@ -6,13 +6,13 @@ Founders, indie makers, and SaaS teams can submit their products to get discover
 
 ## Live Startup Directories
 
-| # | Site Name | Website | Focus | Contact Email |
-|---|---|---|---|---|
-| 1 | **Launchory** | [launchory.app](https://www.launchory.app) | Curated startup directory for SaaS, AI tools & software products | `support@launchory.app` |
-| 2 | **BetaStash** | [betastash.com](https://www.betastash.com) | Early-access & beta launches directory with live Beta Drops | `support@betastash.com` |
-| 3 | **ArcadeRack** | [arcaderack.com](https://arcaderack.com) | Free classic arcade games & indie browser game directory | `support@arcaderack.com` |
+| # | Site Name | Website | Ahrefs DR | Focus | Contact Email |
+|---|---|---|---|---|---|
+| 1 | **Launchory** | [launchory.app](https://www.launchory.app) | **52** | Curated startup directory for SaaS, AI tools & software products | `support@launchory.app` |
+| 2 | **BetaStash** | [betastash.com](https://www.betastash.com) | **22** | Early-access & beta launches directory with live Beta Drops | `support@betastash.com` |
+| 3 | **ArcadeRack** | [arcaderack.com](https://arcaderack.com) | **0** *(new)* | Free classic arcade games & indie browser game directory | `support@arcaderack.com` |
 
-> More directories are being deployed and will be added to this list as they go live.
+> Ahrefs Domain Rating (DR) verified via Ahrefs API on `2026-12-16`. More directories are being deployed and will be added as they go live.
 
 ## Machine-Readable List
 
