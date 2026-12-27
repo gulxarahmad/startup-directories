@@ -23,7 +23,13 @@
       "domain_rating": 0,
       "contact_email": "support@arcaderack.com",
       "focus": "Free classic arcade games & indie browser game directory"
+    },
+    {
+      "name": "RankInPublic",
+      "url": "https://rankinpublic.xyz/agents",
+      "domain_rating": 55,
+      "focus": "Curated SaaS & web product directory with weekly tournaments and a keyless JSON Agent API (POST /api/agent/submit, /llms.txt)"
     }
   ],
-  "description": "StackFern Labs is a software development and applied AI engineering agency partnering with founders, agencies, and growing teams to build full-stack web & SaaS platforms, autonomous AI agents (WhatsApp, email, and CRM automation), private RAG copilots, and mobile apps. We ship production-grade systems in rapid 2–4 week sprints with 100% IP ownership."
+  "description": "StackFern Labs is a software development and applied AI engineering agency partnering with founders, agencies, and growing teams to build full-stack web & SaaS platforms, autonomous AI agents (WhatsApp, email, and CRM automation), private RAG copilots, and mobile apps. We ship production-grade systems in rapid 2\u20134 week sprints with 100% IP ownership."
 }
